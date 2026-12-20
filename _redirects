@@ -1,0 +1,9 @@
+# Old WordPress URLs -> new pages (permanent)
+/index.php/contact                      /contact/    301
+/index.php/contact/                     /contact/    301
+/index.php/the-tall-plumbers-top-tips   /top-tips/   301
+/index.php/the-tall-plumbers-top-tips/  /top-tips/   301
+/the-tall-plumbers-top-tips              /top-tips/   301
+/the-tall-plumbers-top-tips/             /top-tips/   301
+/index.php                              /            301
+/index.php/                             /            301
